@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Python e-commerce DevOps learning project">
+  <title>ShopEase | Python E-Commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="mark">S</span> ShopEase</a>
+    <nav><a href="#products">Products</a><a href="#cart">Cart <span id="cart-count">0</span></a></nav>
+  </header>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">EVERYDAY FINDS, MADE SIMPLE</p>
+      <h1>Good products.<br><span>Better shopping.</span></h1>
+      <p class="intro">A full-stack Python e-commerce demo powered by Flask and MongoDB.</p>
+      <a class="cta" href="#products">Explore products ↓</a>
+    </div>
+    <div class="hero-art"><div class="orb">S</div><div class="float-card">✨ Your next favorite find</div></div>
+  </section>
+  <main>
+    <section id="products" class="section">
+      <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>Popular products</h2></div><span id="product-count" class="muted"></span></div>
+      <p id="load-error" class="notice error" hidden></p>
+      <div id="product-grid" class="product-grid"><p>Loading products…</p></div>
+    </section>
+    <section id="cart" class="cart-section">
+      <div><p class="eyebrow">YOUR SELECTION</p><h2>Shopping cart</h2><div id="cart-items"><p class="muted">Your cart is empty. Add a product to get started.</p></div></div>
+      <form id="checkout" class="checkout">
+        <h3>Demo checkout</h3>
+        <p class="muted">No real payment is collected in this learning project.</p>
+        <label>Full name<input id="customer-name" required placeholder="Your name"></label>
+        <label>Email address<input id="customer-email" type="email" required placeholder="you@example.com"></label>
+        <button id="place-order" class="checkout-button" disabled>Place demo order</button>
+        <p id="order-message" class="notice" hidden></p>
+      </form>
+    </section>
+  </main>
+  <footer>ShopEase · Python Flask + MongoDB · DevOps learning project</footer>
+  <script src="app.js"></script>
+</body>
+</html>
