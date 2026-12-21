@@ -29,7 +29,7 @@ pipeline {
 
     stage('Push images') {
       steps {
-        withCredentials([usernamePassword(credentialsId: 'dockerhub-creds', usernameVariable: 'DH_USER', passwordVariable: 'DH_TOKEN')]) {
+        withCredentials([usernamePassword(credentialsId: 'github-credentials', usernameVariable: 'DH_USER', passwordVariable: 'DH_TOKEN')]) {
           sh '''
             echo "$DH_TOKEN" | docker login -u "$DH_USER" --password-stdin
             docker push "$BACKEND_IMAGE:$IMAGE_TAG"
