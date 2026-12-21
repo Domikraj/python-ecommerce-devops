@@ -2,9 +2,9 @@ pipeline {
   agent any
 
   environment {
-    DOCKERHUB_USER = 'YOUR_DOCKERHUB_USERNAME'
-    BACKEND_IMAGE = "${DOCKERHUB_USER}/python-ecommerce-backend"
-    FRONTEND_IMAGE = "${DOCKERHUB_USER}/python-ecommerce-frontend"
+    DOCKERHUB_USER = 'domikraj'
+    BACKEND_IMAGE = "${domikraj}/python-ecommerce-backend"
+    FRONTEND_IMAGE = "${domikraj}/python-ecommerce-frontend"
     K8S_NAMESPACE = 'ecommerce'
   }
 
